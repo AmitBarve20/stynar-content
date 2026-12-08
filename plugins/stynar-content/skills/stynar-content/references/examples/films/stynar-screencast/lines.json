@@ -1,0 +1,86 @@
+[
+ {
+  "id": "v01",
+  "text": "Your cold email tool can live inside Claude. Here's how to set it up.",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "asr": "Your cold email tool can live inside CLOD. Here's how to set it up."
+ },
+ {
+  "id": "v02",
+  "text": "Step one. In Claude, open Customize, then Connectors.",
+  "asr": "Step 1. In claud, open customize then connectors.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v03",
+  "text": "Click Add, then Add custom connector.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v04",
+  "text": "Step two. Name it Stynar, and paste m c p dot stynar dot com.",
+  "asr": "Step 2. Name it Steiner, and paste MCP.steiner.com.",
+  "sub": "Step two. Name it Stynar,|and paste mcp.stynar.com.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v05",
+  "text": "Keep the recommended sign-in settings, and click Add.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v06",
+  "text": "Step three. Click Connect, and sign in to Stynar.",
+  "asr": "Step 3. Click Connect and sign into Steinar.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v07",
+  "text": "Choose what Claude may do: read only, or make changes. Then approve.",
+  "sub": "Choose what Claude may do:|read only, or make changes. Then approve.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v08",
+  "text": "Step four. In a chat, click plus, open Connectors, and turn Stynar on.",
+  "asr": "Step 4. In a chat, click plus, open Connectors, and turn Steiner on.",
+  "sub": "Step four. In a chat, click +,|open Connectors, and turn Stynar on.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v09",
+  "text": "Now, just ask.",
+  "voice": "af_heart",
+  "speed": 0.92
+ },
+ {
+  "id": "v10",
+  "text": "Stynar finds the leads, and drafts the emails with you.",
+  "asr": "Steinar finds the leads and drafts the emails with you.",
+  "sub": "Stynar finds the leads,|and drafts the emails with you.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v11",
+  "text": "And nothing goes out until you say yes.",
+  "voice": "af_heart",
+  "speed": 0.92
+ },
+ {
+  "id": "v12",
+  "text": "Stynar, inside Claude. The full steps are at the link on screen.",
+  "asr": "Steinar Inside Claude. The full steps are at the link on screen.",
+  "sub": "Stynar, inside Claude.|The full steps are at the link on screen.",
+  "voice": "af_heart",
+  "speed": 0.95
+ }
+]

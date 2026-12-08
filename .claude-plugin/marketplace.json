@@ -1,0 +1,12 @@
+{
+  "name": "stynar-content",
+  "owner": { "name": "AmitBarve20" },
+  "metadata": { "description": "Stynar content workflow for Claude Code" },
+  "plugins": [
+    {
+      "name": "stynar-content",
+      "source": "./plugins/stynar-content",
+      "description": "Turn one Stynar topic into a content pack: a short film (reel + LinkedIn cut), an SEO blog post, an X post and a LinkedIn post."
+    }
+  ]
+}

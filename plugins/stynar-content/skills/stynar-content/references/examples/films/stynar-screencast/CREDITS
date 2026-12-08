@@ -1,0 +1,24 @@
+Stynar inside Claude — Mascot Screencast film · asset sources & licences
+
+Picture      Everything is redrawn in code (HTML/CSS/SVG): no screenshots, no screen recording, no generated images.
+             The renderer, camera, cursor and mascot mechanics are adapted from the Lemo-Opuscar Mascot Screencast style
+             (github.com/lemomo-ai/lemo-opuscar); see its LICENSE.
+Claude UI    The Claude desktop app's interface (layout, light theme, labels) is redrawn to show how to set up a connector.
+             Claude and Anthropic are Anthropic's marks; no Anthropic logo appears. Labels follow Anthropic's help pages
+             (support.claude.com articles 11175166 and 11176164, read 22 Nov 2026). Details the pages don't give are plain redraws.
+             You are responsible for using Claude's interface and name in your post.
+Stynar       "Stynar", its logo (img/stynar-logo.png, from the logo file you supplied, background removed), the pixel mascot built from its ring, the approval window and stynar.com belong to Stynar.
+             The logo is used as a lockup (the mark is the S of "Stynar"). Inside Claude's UI the connector icon is the Stynar mark on a white tile, next to the name "Stynar".
+             The approval window is drawn from stynar.com/docs/mcp (connect, permissions). Lead names, companies and the email
+             in the chat are fictional examples.
+Music        Original score, generated in code (sound.py):
+             Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+             Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+             Samples (CC0): Karoryfer Samples / sfzinstruments, Versilian Community Sample Library (Versilian Studios)
+             The chiptune voice is synthesised in code.
+Sound FX     Synthesised in code (sound.py + the library's core/audio/sfx.py).
+Voice        Kokoro-82M TTS (kokoro-onnx), Apache-2.0 — voice af_heart, speed 0.92–0.95. Checked with faster-whisper (MIT).
+Fonts        Inter (Rasmus Andersson), Newsreader (Production Type), JetBrains Mono (JetBrains) — SIL Open Font License 1.1; licences in fonts/.
+
+Attribution needed when you post (CC BY): the piano and the drums. A line in the post's first comment is enough, e.g.
+"Music: original, played on Salamander Grand Piano (Alexander Holm, CC BY 3.0) and MuldjordKit drums (Lars Muldjord, CC BY 4.0)."

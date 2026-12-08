@@ -1,0 +1,16 @@
+Stynar inside Claude — Sketchnote how-to film · asset sources & licences
+
+Artwork      Every line, marker stroke and letter is drawn procedurally in code (index.html). No generated images.
+             The drawing engine (fineliner, marker, hand lettering along glyph skeletons, glyphs.json, pen foley in mix.py)
+             is adapted from the Lemo-Opuscar Sketchnote style (github.com/lemomo-ai/lemo-opuscar); see its LICENSE.
+Brand        "Stynar", its S mark (redrawn as a sketch) and stynar.com belong to Stynar, the film's owner.
+             Claude is named and its menus are sketched by name only (Settings, Connectors, Add custom connector,
+             tools menu) to show the set-up; no Anthropic logo or screenshot appears.
+             The setup steps follow stynar.com/docs/mcp/connect as of 22 Nov 2026.
+Music        Original score, generated in code (music/score.py), played on CC0 samples:
+             FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios),
+             Versilian Community Sample Library (Versilian Studios). No attribution required.
+Sound FX     Pen, marker and paper sounds synthesised in code (mix.py + the library's core/audio/sfx.py).
+Voice        Kokoro-82M TTS (kokoro-onnx), Apache-2.0 — voice af_heart, speed 0.9–0.92. Checked with faster-whisper (MIT).
+Fonts        Kalam Bold (Indian Type Foundry), Patrick Hand (Patrick Wagesreiter) — SIL Open Font License 1.1, licences in fonts/.
+Style        Grammar learned from live sketchnoting and graphic recording. No layout, icon, lettering or music is copied.

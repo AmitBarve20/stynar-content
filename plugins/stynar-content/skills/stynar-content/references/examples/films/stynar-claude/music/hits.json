@@ -1,0 +1,134 @@
+{
+ "bpm": 100,
+ "beat": 0.6,
+ "key": "D major",
+ "duration": 53.0,
+ "silences": [
+  [
+   0.0,
+   4.3
+  ],
+  [
+   45.9,
+   46.3
+  ]
+ ],
+ "hits": [
+  {
+   "t": 4.3,
+   "label": "title: music enters, harp roll D + glockenspiel"
+  },
+  {
+   "t": 5.5,
+   "label": "title: gentle marimba pulse begins"
+  },
+  {
+   "t": 6.6,
+   "label": "step 1: Bm chord + kalimba D5"
+  },
+  {
+   "t": 6.62,
+   "label": "step 1: glockenspiel sparkle"
+  },
+  {
+   "t": 10.5,
+   "label": "step 1: marimba fill"
+  },
+  {
+   "t": 12.6,
+   "label": "step 2: G chord + kalimba B4"
+  },
+  {
+   "t": 12.62,
+   "label": "step 2: glockenspiel sparkle"
+  },
+  {
+   "t": 12.9,
+   "label": "step 2: marimba fill"
+  },
+  {
+   "t": 19.5,
+   "label": "step 2: marimba fill"
+  },
+  {
+   "t": 19.8,
+   "label": "step 3: Em chord + kalimba E5"
+  },
+  {
+   "t": 19.8,
+   "label": "step 3: bowed vibraphone breath (Em)"
+  },
+  {
+   "t": 19.82,
+   "label": "step 3: glockenspiel sparkle"
+  },
+  {
+   "t": 24.0,
+   "label": "step 3: marimba fill"
+  },
+  {
+   "t": 28.8,
+   "label": "step 4: A chord + kalimba C#5"
+  },
+  {
+   "t": 28.82,
+   "label": "step 4: glockenspiel sparkle"
+  },
+  {
+   "t": 29.1,
+   "label": "step 4: marimba fill"
+  },
+  {
+   "t": 33.6,
+   "label": "step 4: marimba fill"
+  },
+  {
+   "t": 34.0,
+   "label": "payoff: D lift, kalimba A4, pizzicato violins enter"
+  },
+  {
+   "t": 36.4,
+   "label": "payoff: G"
+  },
+  {
+   "t": 38.8,
+   "label": "payoff: Em"
+  },
+  {
+   "t": 40.0,
+   "label": "payoff: A"
+  },
+  {
+   "t": 41.7,
+   "label": "payoff: violin pizz run-up to YES"
+  },
+  {
+   "t": 42.3,
+   "label": "YES circled: glockenspiel + kalimba figure (D)"
+  },
+  {
+   "t": 43.2,
+   "label": "pull-back: glockenspiel climb (D major arpeggio, 2.4 s)"
+  },
+  {
+   "t": 45.9,
+   "label": "rest (half a beat) 45.9-46.3"
+  },
+  {
+   "t": 46.4,
+   "label": "closing chord D: harp strum + vibraphone + glockenspiel + low pizz D"
+  },
+  {
+   "t": 47.6,
+   "label": "sparse marimba under last line"
+  },
+  {
+   "t": 49.5,
+   "label": "tag: quiet marimba/kalimba"
+  },
+  {
+   "t": 51.8,
+   "label": "final soft vibraphone D chord, rings to 53.0 (fade 52.5-53.0)"
+  }
+ ]
+}

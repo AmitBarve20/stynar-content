@@ -1,0 +1,82 @@
+[
+ {
+  "id": "v01",
+  "text": "Here's a cold email campaign, run without opening a dashboard.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v02",
+  "text": "Step one. Open Claude or ChatGPT, and say who you want to reach.",
+  "asr": "Step 1. Open cloud or chat GPT, and say who you want to reach.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v03",
+  "text": "Stynar finds the leads.",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "asr": "Steiner finds the leads."
+ },
+ {
+  "id": "v04",
+  "text": "Step two. It researches every lead.",
+  "asr": "Step 2. It researches every lead.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v05",
+  "text": "Each email gets one real line about their company.",
+  "asr": "Each email gets 1 real line about their company.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v06",
+  "text": "Step three. The rest is your frame, in your own words.",
+  "asr": "Step 3. The rest is your frame, in your own words.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v07",
+  "text": "So every email still sounds like you.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v08",
+  "text": "Step four. Nothing sends until you say so.",
+  "asr": "Step 4. Nothing sends until you say so.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v09",
+  "text": "You check the copy, the follow-ups, and who it goes to.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v10",
+  "text": "Then, you approve.",
+  "voice": "af_heart",
+  "speed": 0.9
+ },
+ {
+  "id": "v11",
+  "text": "Replies and booked meetings come back to the same chat.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "v12",
+  "text": "Try Stynar. Set it up at stynar dot com, slash chat G P T.",
+  "voice": "af_heart",
+  "speed": 0.93,
+  "asr": "Try Steiner. Set it up at Steiner.com slash chat GPT.",
+  "sub": "Try Stynar. Set it up at stynar.com/chatgpt."
+ }
+]

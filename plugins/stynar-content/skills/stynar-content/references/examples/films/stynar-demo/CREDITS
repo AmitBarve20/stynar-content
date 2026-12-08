@@ -1,0 +1,24 @@
+Without a Dashboard — Stynar LinkedIn demo film (Mid-century Cartoon style) · asset sources & licences
+
+Artwork      All characters, props, the chat set, letters, patterns and backgrounds are drawn procedurally in code
+             (engine/, film.js). No generated images, no stock footage.
+Brand        "Stynar", the S mark (redrawn in the style) and stynar.com belong to Stynar, the film's owner.
+             Claude and ChatGPT are named in the narration only, as the chat apps Stynar runs in; no logos of theirs appear.
+             "Dana Reyes", "Kiteline", "Sam" and "The Business Daily" are fictional examples.
+Music        Original score, generated in code (music/score.py), played on:
+             Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0
+                    (https://creativecommons.org/licenses/by/4.0/)
+             Samples (CC0): Karoryfer Samples / sfzinstruments (Sneakybass), VS Chamber Orchestra: Community Edition
+                    (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+             Brushes and finger snaps synthesised in code.
+Sound FX     Synthesised in code (mix.py + the library's core/audio/sfx.py). No recorded samples.
+Voice        Kokoro-82M TTS (kokoro-onnx), Apache-2.0 — voice af_heart, speed 0.93–0.95. Checked with faster-whisper (MIT).
+Fonts        Oleo Script (Soytutype), Alfa Slab One (JM Solé), Jost (indestructible type*) — SIL Open Font License 1.1;
+             licence texts in fonts/.
+Engine       Drawing engine adapted from the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar); see its LICENSE.
+Style        Grammar learned from 1950s limited animation, classroom films and mid-century print design.
+             No character, design, lettering or music from any existing work is reproduced.
+
+Attribution note: when you post the film, the MuldjordKit drums (CC BY 4.0) need credit. A line in the post's
+first comment or description is enough, e.g. "Music: original, played on CC0 samples and the MuldjordKit drums by
+Lars Muldjord (CC BY 4.0)."

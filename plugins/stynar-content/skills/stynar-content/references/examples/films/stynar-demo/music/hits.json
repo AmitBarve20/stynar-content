@@ -1,0 +1,210 @@
+{
+ "bpm": 120,
+ "beat": 0.5,
+ "bar": 2.0,
+ "duration": 54.0,
+ "silences": [
+  [
+   35.5,
+   36.0
+  ]
+ ],
+ "hits": [
+  {
+   "t": 0.5,
+   "label": "card fall 1: vib stab"
+  },
+  {
+   "t": 1.0,
+   "label": "card fall 2: vib stab"
+  },
+  {
+   "t": 1.5,
+   "label": "card fall 3: vib stab"
+  },
+  {
+   "t": 2.0,
+   "label": "card fall 4: vib stab"
+  },
+  {
+   "t": 2.0,
+   "label": "TITLE slab: strong accent Fmaj9 + flute pickup"
+  },
+  {
+   "t": 2.5,
+   "label": "card fall 5: vib stab"
+  },
+  {
+   "t": 3.0,
+   "label": "card fall 6: vib stab"
+  },
+  {
+   "t": 5.5,
+   "label": "STEP 1 medallion stamp: vib Fmaj9"
+  },
+  {
+   "t": 10.5,
+   "label": "send click (snap accent)"
+  },
+  {
+   "t": 11.0,
+   "label": "lead tile 1: celesta A5"
+  },
+  {
+   "t": 11.25,
+   "label": "lead tile 2: celesta C6"
+  },
+  {
+   "t": 11.5,
+   "label": "lead tile 3: celesta D6"
+  },
+  {
+   "t": 11.75,
+   "label": "lead tile 4: celesta E6"
+  },
+  {
+   "t": 12.0,
+   "label": "lead tile 5: celesta F6"
+  },
+  {
+   "t": 12.25,
+   "label": "lead tile 6: celesta G6"
+  },
+  {
+   "t": 12.5,
+   "label": "lead tile 7: celesta A6"
+  },
+  {
+   "t": 12.75,
+   "label": "lead tile 8: celesta C7"
+  },
+  {
+   "t": 13.0,
+   "label": "lead tile 9: celesta D7"
+  },
+  {
+   "t": 13.5,
+   "label": "STEP 2 medallion stamp: vib Dm9"
+  },
+  {
+   "t": 15.0,
+   "label": "magnifier sweep: vib glissando 15.0–16.5"
+  },
+  {
+   "t": 17.5,
+   "label": "line lifts: soft vib accent"
+  },
+  {
+   "t": 18.5,
+   "label": "line drops into the letter: soft vib accent (falling)"
+  },
+  {
+   "t": 21.5,
+   "label": "STEP 3 medallion stamp: vib Gm9"
+  },
+  {
+   "t": 23.0,
+   "label": "letter tag 1: celesta D6 + light vib"
+  },
+  {
+   "t": 23.5,
+   "label": "letter tag 2: celesta F6 + light vib"
+  },
+  {
+   "t": 24.0,
+   "label": "letter tag 3: celesta A6 + light vib"
+  },
+  {
+   "t": 24.5,
+   "label": "letter tag 4: celesta Bb6 + light vib"
+  },
+  {
+   "t": 25.5,
+   "label": "signature 1: celesta arpeggio"
+  },
+  {
+   "t": 26.5,
+   "label": "signature 2: celesta arpeggio (Db9)"
+  },
+  {
+   "t": 27.5,
+   "label": "STEP 4 medallion stamp: vib C9"
+  },
+  {
+   "t": 31.25,
+   "label": "tick: vib ding E5"
+  },
+  {
+   "t": 32.25,
+   "label": "tick: vib ding G5"
+  },
+  {
+   "t": 32.75,
+   "label": "tick: vib ding C6"
+  },
+  {
+   "t": 35.5,
+   "label": "TOTAL SILENCE 35.5–36.0 (all tails faded by 35.45)"
+  },
+  {
+   "t": 36.0,
+   "label": "APPROVE click: full band re-enters, vib glissando up"
+  },
+  {
+   "t": 36.5,
+   "label": "payoff ring 1: vib Gmaj9"
+  },
+  {
+   "t": 37.5,
+   "label": "payoff ring 2: vib Em9"
+  },
+  {
+   "t": 38.5,
+   "label": "payoff ring 3: vib Am9"
+  },
+  {
+   "t": 39.5,
+   "label": "payoff ring 4: vib D9"
+  },
+  {
+   "t": 40.0,
+   "label": "reply returns 1: vib D6 + celesta F#6"
+  },
+  {
+   "t": 40.5,
+   "label": "reply returns 2: vib F#6 + celesta A6"
+  },
+  {
+   "t": 41.0,
+   "label": "reply returns 3: vib A6 + celesta D7"
+  },
+  {
+   "t": 42.0,
+   "label": "fold to bubble: descending celesta"
+  },
+  {
+   "t": 42.5,
+   "label": "meeting stamp: vib accent Em9"
+  },
+  {
+   "t": 46.0,
+   "label": "end wipe: drop to brushes + bass"
+  },
+  {
+   "t": 46.5,
+   "label": "END medallion stamp: held Fmaj9, motor tremolo"
+  },
+  {
+   "t": 47.5,
+   "label": "url pop: celesta ping"
+  },
+  {
+   "t": 51.5,
+   "label": "flute tag 51.5–53.5"
+  },
+  {
+   "t": 53.0,
+   "label": "final soft vib chord Fmaj9 (rings to 54.0, fade 53.6–54.0)"
+  }
+ ]
+}

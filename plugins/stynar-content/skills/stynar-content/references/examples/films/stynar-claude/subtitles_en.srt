@@ -1,0 +1,43 @@
+1
+00:00:00,800 --> 00:00:06,880
+Your cold email tool can live inside Claude. Here's how to set it up, in four steps.
+
+2
+00:00:07,000 --> 00:00:10,980
+Step one. In Claude, open Settings, then Connectors.
+
+3
+00:00:11,100 --> 00:00:13,480
+Choose Add custom connector.
+
+4
+00:00:13,600 --> 00:00:20,680
+Step two. Name it Stynar, and paste mcp.stynar.com. Then click Add.
+
+5
+00:00:20,800 --> 00:00:24,380
+Step three. Click Connect, and sign in to Stynar.
+
+6
+00:00:24,500 --> 00:00:29,580
+Choose what Claude may do: read only, or make changes. Then approve.
+
+7
+00:00:29,700 --> 00:00:34,580
+Step four. In any chat, turn Stynar on from the tools menu.
+
+8
+00:00:34,700 --> 00:00:36,580
+Now, just ask.
+
+9
+00:00:36,700 --> 00:00:40,480
+Claude finds the leads, and writes the emails with you.
+
+10
+00:00:40,600 --> 00:00:44,025
+And nothing goes out until you say yes.
+
+11
+00:00:44,800 --> 00:00:49,879
+Stynar, inside Claude. The full steps are at the link on screen.

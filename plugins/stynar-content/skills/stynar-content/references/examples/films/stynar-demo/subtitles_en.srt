@@ -1,0 +1,47 @@
+1
+00:00:00,500 --> 00:00:05,710
+Here's a cold email campaign, run without opening a dashboard.
+
+2
+00:00:05,750 --> 00:00:10,760
+Step one. Open Claude or ChatGPT, and say who you want to reach.
+
+3
+00:00:10,800 --> 00:00:13,710
+Stynar finds the leads.
+
+4
+00:00:13,750 --> 00:00:16,360
+Step two. It researches every lead.
+
+5
+00:00:16,400 --> 00:00:21,567
+Each email gets one real line about their company.
+
+6
+00:00:21,750 --> 00:00:24,960
+Step three. The rest is your frame, in your own words.
+
+7
+00:00:25,000 --> 00:00:27,710
+So every email still sounds like you.
+
+8
+00:00:27,750 --> 00:00:30,710
+Step four. Nothing sends until you say so.
+
+9
+00:00:30,750 --> 00:00:33,960
+You check the copy, the follow-ups, and who it goes to.
+
+10
+00:00:34,000 --> 00:00:36,500
+Then, you approve.
+
+11
+00:00:38,500 --> 00:00:44,083
+Replies and booked meetings come back to the same chat.
+
+12
+00:00:46,500 --> 00:00:51,918
+Try Stynar. Set it up at stynar.com/chatgpt.
