@@ -2,7 +2,7 @@
 # Rebuild "Stynar inside Claude" (Sketchnote, 1080×1350, 24 fps) from scratch: sh build.sh
 # Only changed pictures? SKIP_AUDIO=1 sh build.sh
 set -e
-LIB=${LIB:-/Users/amit-adda/lemo-opuscar}
+LIB=${LIB:-$HOME/lemo-opuscar}
 export LIB
 HERE=$(cd "$(dirname "$0")" && pwd)
 [ -f "$LIB/core/render/video.mjs" ] || { echo "set LIB to the Lemo-Opuscar library folder"; exit 1; }

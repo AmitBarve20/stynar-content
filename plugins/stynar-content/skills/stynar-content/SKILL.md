@@ -1,7 +1,7 @@
 ---
 name: stynar-content
 description: Turn one Stynar topic into a full content pack - a short video (made in code with the Lemo-Opuscar film skill), an SEO blog post, an X post or thread and a LinkedIn post - all saved in one folder. Use when the user asks to make content, a video, a post, a blog or "the next piece" for Stynar, names a Post_Calendar row ("do post #5"), or runs /stynar-content.
-argument-hint: "<topic, or Post_Calendar row number like #5> [no-video] [style:<name>]"
+argument-hint: "<topic, or Post_Calendar row number like #5> [no-video] [style:<name>] | autopilot | render <date-slug>"
 ---
 
 # Stynar content pack
@@ -18,6 +18,16 @@ One topic in, four pieces out, in the same voice and with the same facts:
 | Drive + links | Drive `Content/<date>-<slug>/` + a row in the sheet's `Content_Links` tab | after the user approves the videos: both videos, the blog `.md`, the LinkedIn post `.md` and the X post `.md` uploaded, all links logged |
 
 Everything for one topic goes in `content/<YYYY-MM-DD>-<slug>/` under the current working folder (create `content/` if it isn't there). House-style examples ship with this skill in [`references/examples/`](references/examples/): the two video scripts and the blog post as `.md`, and the source of three earlier films in `references/examples/films/` (`stynar-claude/`, `stynar-demo/`, `stynar-screencast/`, each with its `TREATMENT.md`, `lines.json`, `build.sh` and poster; the rendered videos are not included). Read them as examples of the house style.
+
+## Modes
+
+| Mode | Started by | What changes |
+|---|---|---|
+| **Interactive** (default) | the user, in Claude Code | Steps 0-8 as written, with both stops for the user (style, final videos). |
+| **Autopilot** | a scheduled run, `/stynar-content autopilot` | No stops and nobody to ask. Makes everything except the rendered videos, saves it to Drive and the sheet as `Ready for review`, and ends with a review summary. See [Autopilot mode](#autopilot-mode). |
+| **Render** | the user on their Mac or PC, `/stynar-content render <date-slug>` | Builds and renders the two videos for a pack that autopilot made, then uploads them and fills in its links. See [Render mode](#render-mode). |
+
+The cloud runs that autopilot uses have no headless browser, so they can't render films. That is why the videos are a separate render step on a machine with the film tools.
 
 Read [`references/brand.md`](references/brand.md) before you write anything. It has the positioning, the hard rules and the source list.
 
@@ -52,7 +62,7 @@ Build the narration with [`references/storytelling-playbook.md`](references/stor
 
 ## 3. Video
 
-Make the films with the **`lemo-opuscar` skill** (installed as a user skill in `~/.claude/skills/lemo-opuscar`; library: github.com/lemomo-ai/lemo-opuscar, local copy at `C:\Users\AMIT\lemo-opuscar` on Windows, `/Users/amit-adda/lemo-opuscar` on the Mac). Load it and follow it.
+Make the films with the **`lemo-opuscar` skill** (installed as a user skill in `~/.claude/skills/lemo-opuscar`; library: github.com/lemomo-ai/lemo-opuscar). The library lives at `$LIB`: the path its `scripts/setup.sh` prints on its last line, by default `~/lemo-opuscar` in the home folder on Mac, Windows and Linux. Never write a fixed user path into a film's files: use `${LIB:-$HOME/lemo-opuscar}` in shell and `os.environ.get('LIB', os.path.expanduser('~/lemo-opuscar'))` in Python. Load the skill and follow it.
 
 ### 3a. Pick the style, then stop for approval
 
@@ -128,5 +138,36 @@ Run this step only **after the user has approved the final videos** (a clear yes
 6. Tell the user the Drive folder link and which sheet row was added.
 
 If the user changes a video, the blog or a post after upload, upload the new version with the same name (for an `.md`, `update_file` on the existing Drive file keeps its link), and write "replaced <date>" in Notes rather than adding a second row.
+
+## Autopilot mode
+
+For a scheduled run with nobody to answer. Everything above still holds (Facts first, brand rules, the storytelling playbook, every check) except where this section says otherwise. Never stop to ask: where a step says ask or wait, make the safe choice below and note it in the review summary.
+
+**Before you start.** Read the strategy sheet's `Content_Links` tab. If 3 or more rows have Status `Ready for review`, make nothing: end with a one-line summary saying how many packs are waiting and their topics. If a pack folder for the same topic already exists in Drive `Content` (`search_files`), pick another topic.
+
+**0. Topic.** From `Post_Calendar`, take the lowest-numbered row with Status `Idea` whose *Proof or asset needed* you can meet yourself from stynar.com, its docs and blog, or the Stynar MCP tools' read-only answers. Skip any row that needs a real quote, real numbers or analytics, a recorded demo, a co-founder's or founder's confirmation, written permission, final pricing or pilot terms, a populated changelog, or anything else only a person can give. Never use the "Parked" rows. If no row qualifies, write a free topic: one idea, in the pillar used least in the last 4 `Content_Links` rows, that obeys every hard rule and needs no human proof. Never add or move rows in `Post_Calendar`.
+
+**1-2. Facts and script** as written. A fact you can't source is left out, never guessed.
+
+**3. Video: plan only.** Don't render. Clone or update the library (`sh scripts/autopilot-setup.sh` from the repo root does it, with no packages) and read `$LIB/styles/*/style.json` and the chosen style's `STYLE.md`. Pick the style yourself by the rules in 3a, never one used in the last 3 `Content_Links` rows (column E), and name 2 alternatives with a line each in the summary. Write the film plan in the pack's `video/` folder: `TREATMENT.md` (the library's format, DIRECTOR.md §4, with both frame sizes), `lines.json` (the narration in the library's format, with `reel: cut` lines marked) and `STYLE-PICK.md` (the style slug, why, the 2 alternatives, and the brand colour notes). Don't write film code you can't check: render mode builds it.
+
+**4-6. Blog, X and LinkedIn** as written. Put `[VIDEO: <slug>-linkedin.mp4, rendered in render mode]` where the embed goes.
+
+**7. Check** as written. On a calendar row, set Status to `Drafted` and write the Drive folder link in Notes.
+
+**8. Save, without waiting for approval.** Uploading to the private Content folder isn't publishing. Make the piece's folder `<YYYY-MM-DD>-<slug>` in `Content` with the Drive connector, then upload as `.md`/text files (never Google Docs): `script.md`, `<slug>-blog.md`, `<slug>-linkedin-post.md`, `<slug>-x-post.md`, and a `video` subfolder holding `TREATMENT.md`, `lines.json` and `STYLE-PICK.md`. Check each returned `fileSize`. Append the `Content_Links` row with the video cells as `Not made yet: render mode` and Status `Ready for review`.
+
+**Review summary.** End the run with a short message to the user: the topic and its calendar row (or "free topic" and its pillar), the audience label, the Drive folder link, a one-line hook from each piece, the X single-post character count, the style picked with its 2 alternatives, anything that still needs a person (proof to confirm, UI steps to click through once), and how to get the videos: run `/stynar-content render <date-slug>` on the Mac. Say plainly that nothing has been posted.
+
+**Never, in autopilot:** post, publish or schedule anything; send email or messages; spend Stynar credits or use any Stynar tool that changes something (read-only tools only); change sheet cells other than the two calendar cells and the new `Content_Links` row. If a connector fails, save what you can and say in the summary what didn't save.
+
+## Render mode
+
+Run by the user on a machine with the film tools (`lemo-opuscar` installed, `sh setup.sh deps voice music` done) and Google Drive for desktop. `<date-slug>` names a pack folder that autopilot made in Drive `Content`.
+
+1. Find the pack in the Drive for desktop `Content` folder (Mac: `~/Library/CloudStorage/GoogleDrive-amitbarvestynar@gmail.com/My Drive/Content/`; Windows: the Google Drive letter's `My Drive\Content\`). Copy it to `content/<date-slug>/` in the current folder and work there, so render frames never sync to Drive.
+2. Read `script.md`, `video/STYLE-PICK.md`, `video/TREATMENT.md` and `video/lines.json`. Tell the user the style autopilot picked and its alternatives in one line, and go on with the pick unless they name another.
+3. Do step 3b: build the film project from the treatment and narration with the film skill, run its checks and approval points, and render both cuts.
+4. After the user approves the rendered cuts, do step 8's video part: copy both mp4s, both posters and both `.srt` into the pack's Drive for desktop folder, wait for sync, and replace the two `Not made yet` cells in the pack's `Content_Links` row with the links. Leave Status for the user to change.
 
 **Never publish or post anything** (LinkedIn, X, the blog CMS) without the user's yes for that specific post. This skill drafts and the user ships. Uploading to the private Content folder and logging links isn't publishing.

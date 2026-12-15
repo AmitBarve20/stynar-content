@@ -3,7 +3,7 @@ Inputs: timeline.json, voices/*.wav, events.json (from index.html), music/score.
 Run: LIB=<library> "$LIB/.venv/bin/python" mix.py   (pen foley adapted from the Lemo-Opuscar Sketchnote demo)"""
 import json, os, sys
 import numpy as np, soundfile as sf, soxr
-LIB = os.environ.get('LIB', '/Users/amit-adda/lemo-opuscar'); sys.path.insert(0, LIB)
+LIB = os.environ.get('LIB', os.path.expanduser('~/lemo-opuscar')); sys.path.insert(0, LIB)
 from core.audio.sfx import SR, bp, lp, hp, add, compress, limit, click, whoosh
 HERE = os.path.dirname(os.path.abspath(__file__))
 TL = json.load(open(os.path.join(HERE, 'timeline.json')))

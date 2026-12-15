@@ -6,7 +6,7 @@ total stop (room tone only) for the silence before the promise → band back on 
 a calm two-bar groove under the last line → final chord rings out.
 Foley synths, ducking and mix chain adapted from the Lemo-Opuscar Mascot Screencast demo's sound.py; the music is new."""
 import sys, os, json, numpy as np, soundfile as sf, soxr
-LIB = os.environ.get('LIB', '/Users/amit-adda/lemo-opuscar'); sys.path.insert(0, LIB)
+LIB = os.environ.get('LIB', os.path.expanduser('~/lemo-opuscar')); sys.path.insert(0, LIB)
 from core.audio.sfx import SR, bp, lp, hp, noise, add, compress, limit, click as sclick
 from core.audio import sampler as S
 HERE = os.path.dirname(os.path.abspath(__file__))

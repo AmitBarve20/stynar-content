@@ -3,10 +3,10 @@ Small, wooden and plucked: marimba (main), pizzicato cello/contrabass line, solo
 kalimba accents, glockenspiel sparkle, harp + vibraphone chords, bowed vibraphone for one airy held moment.
 No drums, no pads. D major, 100 BPM (beat 0.6 s); each section's chord + a kalimba note land exactly on its cue.
 Run from the library root:
-  cd /Users/amit-adda/lemo-opuscar && .venv/bin/python "/Users/amit-adda/Downloads/Stynar video/stynar-claude/music/score.py"
+  cd "$LIB" && .venv/bin/python "<film folder>/music/score.py"
 """
 import sys, os, json
-LIB = '/Users/amit-adda/lemo-opuscar'
+LIB = os.environ.get('LIB', os.path.expanduser('~/lemo-opuscar'))
 sys.path.insert(0, LIB); sys.path.insert(0, '.')
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, welch

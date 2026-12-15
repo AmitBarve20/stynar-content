@@ -3,10 +3,10 @@ vibraphone (chords, stabs, glissandi, motor tremolo) / flute (melody in the gaps
 brushed drums (sticks on the ride in the payoff) / celesta (soft glockenspiel + sine partials) / finger snaps (synthesised)
 120 BPM, 4/4, 54.000 s = 27 bars. F major; payoff in G major; ends on a held Fmaj9.
 Run from the library root:
-  cd /Users/amit-adda/lemo-opuscar && .venv/bin/python "/Users/amit-adda/Downloads/Stynar video/stynar-demo/music/score.py"
+  cd "$LIB" && .venv/bin/python "<film folder>/music/score.py"
 """
 import sys, os, json
-LIB = '/Users/amit-adda/lemo-opuscar'
+LIB = os.environ.get('LIB', os.path.expanduser('~/lemo-opuscar'))
 sys.path.insert(0, LIB); sys.path.insert(0, '.')
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, welch

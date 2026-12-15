@@ -24,6 +24,17 @@ Re-run after `git pull` to update.
 
 In any folder, ask Claude "make the next Stynar post", "do post #5", or type `/stynar-content <topic> [no-video] [style:<name>]`.
 
+## Autopilot
+
+A scheduled Claude Code run calls `/stynar-content autopilot` (twice a week). Each run picks the next calendar row it can
+make without human proof (or a free topic once the calendar runs out), writes the script, film plan, blog, X post and
+LinkedIn post, saves them to the Drive `Content` folder and logs a `Content_Links` row as `Ready for review`. It never posts.
+It skips a run when 3 packs are already waiting for review.
+
+Cloud runs have no headless browser, so videos are rendered on your machine: `/stynar-content render <date-slug>`
+builds both cuts from the pack's film plan, then uploads them and fills in the links. Details: the Autopilot mode and
+Render mode sections of `SKILL.md`.
+
 ## Needs
 
 - The **lemo-opuscar** skill and library for the films (github.com/lemomo-ai/lemo-opuscar). Skip with `no-video`.

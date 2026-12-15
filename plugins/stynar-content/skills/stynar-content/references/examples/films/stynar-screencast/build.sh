@@ -1,7 +1,7 @@
 #!/bin/sh
 # Rebuild "Stynar inside Claude" (Mascot Screencast, 1080×1350, 30 fps): sh build.sh      (SKIP_VOICE=1 keeps the voice files)
 set -e
-LIB=${LIB:-/Users/amit-adda/lemo-opuscar}
+LIB=${LIB:-$HOME/lemo-opuscar}
 export LIB
 HERE=$(cd "$(dirname "$0")" && pwd)
 [ -f "$LIB/core/render/video.mjs" ] || { echo "set LIB to the Lemo-Opuscar library folder"; exit 1; }

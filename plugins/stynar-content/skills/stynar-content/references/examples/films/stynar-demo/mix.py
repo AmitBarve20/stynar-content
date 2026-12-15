@@ -4,7 +4,7 @@ Three layers: ambience (room tone + a quiet clock tick on the half-note grid), f
 rubber stamps, pen, plastic button), music ducked ~8 dB under the voice.
 Silence: 35.5–36.0 s is total (ambience too); the first sound after it is the APPROVE click."""
 import sys, os, json, numpy as np, soundfile as sf, soxr
-LIB = os.environ.get('LIB', '/Users/amit-adda/lemo-opuscar'); sys.path.insert(0, LIB)
+LIB = os.environ.get('LIB', os.path.expanduser('~/lemo-opuscar')); sys.path.insert(0, LIB)
 from core.audio.sfx import SR, t_, env_exp, bp, lp, hp, norm, brown, clack, whoosh, thump, ding, pop, add, compress, limit
 D = os.path.dirname(os.path.abspath(__file__))
 E = json.load(open(os.path.join(D, 'events.json'))); TL = json.load(open(os.path.join(D, 'timeline.json')))
