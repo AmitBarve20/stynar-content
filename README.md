@@ -5,7 +5,7 @@ voiceover and captions), an SEO blog post, an X post + thread, and a LinkedIn po
 `content/<date>-<slug>/` of whatever folder you run it in.
 
 The workflow itself is in [`plugins/stynar-content/skills/stynar-content/SKILL.md`](plugins/stynar-content/skills/stynar-content/SKILL.md);
-brand rules, palette and source IDs are in `references/brand.md`; house-style examples in `references/examples/`.
+brand rules, palette and source IDs are in `references/brand.md`; the storytelling rules every script follows are in `references/storytelling-playbook.md`; house-style examples in `references/examples/`.
 
 ## Install (pick one)
 

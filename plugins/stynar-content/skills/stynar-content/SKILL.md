@@ -21,6 +21,8 @@ Everything for one topic goes in `content/<YYYY-MM-DD>-<slug>/` under the curren
 
 Read [`references/brand.md`](references/brand.md) before you write anything. It has the positioning, the hard rules and the source list.
 
+Read [`references/storytelling-playbook.md`](references/storytelling-playbook.md) before you write the script. Every video script follows it, and the hooks of the blog, X and LinkedIn posts use it too.
+
 ## 0. Pick the topic
 
 - **A row number** (`#5`, "post 9"): read that row from the `Post_Calendar` tab of the strategy sheet (ID in `references/brand.md`). Its *Topic*, *Hook idea*, *Audience*, *Proof or asset needed* and *Link or CTA* form the brief. Read only the Pillar, ignore the Date column.
@@ -45,6 +47,8 @@ Every video comes in **two formats** with the same story, voice and music:
 | **LinkedIn** | 4:5, 1080×1350 | 45-60 s | LinkedIn feed (also fine on X) |
 
 Both have an English voiceover and burned-in captions. The hook has to land in the first 3 seconds, and the last frame shows the CTA URL. The reel is the tighter cut: the same narration lines with the least essential ones dropped (mark them `reel: cut` in the narration list). Write one shot table that notes where the reel framing differs.
+
+Build the narration with [`references/storytelling-playbook.md`](references/storytelling-playbook.md): write the last line first, then the hook, set up stakes and a specific big question, join beats with *but / therefore*, include at least one head fake, and re-hook at each section boundary. Before moving on, tick its **Script checklist** in `script.md` and fix anything that fails.
 
 ## 3. Video
 
